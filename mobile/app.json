@@ -1,0 +1,40 @@
+{
+  "expo": {
+    "name": "Snapshoot",
+    "slug": "snapshoot",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "automatic",
+    "splash": {
+      "backgroundColor": "#0f172a"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "io.snapshoot.app",
+      "infoPlist": {
+        "NSCameraUsageDescription": "Snapshoot needs access to the camera to capture photos and short videos.",
+        "NSMicrophoneUsageDescription": "Snapshoot needs access to the microphone to record short videos.",
+        "NSLocationWhenInUseUsageDescription": "Snapshoot uses your location to show nearby stories.",
+        "NSPhotoLibraryUsageDescription": "Snapshoot needs access to your photos to share images."
+      }
+    },
+    "android": {
+      "package": "io.snapshoot.app",
+      "permissions": [
+        "android.permission.CAMERA",
+        "android.permission.RECORD_AUDIO",
+        "android.permission.ACCESS_FINE_LOCATION",
+        "android.permission.ACCESS_COARSE_LOCATION",
+        "android.permission.READ_EXTERNAL_STORAGE"
+      ]
+    },
+    "plugins": [
+      ["expo-camera", { "cameraPermission": "Allow Snapshoot to access your camera." }],
+      ["expo-location", { "locationAlwaysAndWhenInUsePermission": "Allow Snapshoot to use your location to discover stories nearby." }],
+      ["expo-image-picker", { "photosPermission": "Allow Snapshoot to access your photos." }]
+    ],
+    "extra": {
+      "apiUrl": "http://10.0.2.2:4000"
+    }
+  }
+}
